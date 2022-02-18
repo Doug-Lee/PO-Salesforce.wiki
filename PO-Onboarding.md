@@ -12,3 +12,5 @@ Programmatic customizations are created through custom code written by developer
      - Custom UI
      - Complex business logic
 - Integrate with outside systems, i.e. Databases, software, platforms
+
+Ultimately when deciding between declarative and programmatic development. Declarative should always be the first option, Salesforce is built to be efficient with these tools. Programmatic development should come into play when a goal is unable to be achieved through declarative tools.
