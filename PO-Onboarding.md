@@ -9,6 +9,6 @@ Declarative customizations can be created without coding knowledge through the u
 
 Programmatic customizations are created through custom code written by developers.
 - Can create functionality that does not exist on the platform.
--- Custom UI
+     - Custom UI
 - Integrate with outside systems, i.e. Databases, software, platforms.
 - 
